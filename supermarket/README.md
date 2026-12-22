@@ -1,5 +1,5 @@
-# Nishan Supermarket – Phase 3 Setup Guide
-## COMP333 | Birzeit University
+# Nishan Supermarket 
+
 
 ---
 
@@ -40,8 +40,8 @@ nishan_project/
 **Your DB credentials in DBConnection.java:**
 ```
 URL:      jdbc:mysql://localhost:3306/nishan_supermarket
-User:     root123
-Password: root123
+User:    -
+Password: -
 ```
 Change these if your MySQL credentials are different.
 
@@ -93,7 +93,7 @@ Clicking **Supermarket** card → opens the Product Management module (full CRUD
 
 ---
 
-## ✅ What's Working (Phase 3)
+## ✅ What's Working 
 
 - [x] JavaFX UI with professional navbar
 - [x] Home page with hero image
@@ -107,4 +107,3 @@ Clicking **Supermarket** card → opens the Product Management module (full CRUD
 
 ---
 
-*Nishan Supermarket | COMP333 | Birzeit University*
